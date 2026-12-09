@@ -470,7 +470,7 @@ if ($MyInvocation.InvocationName -ne '.') {
         Write-Host 'Please read the instructions before running this script!!' -ForegroundColor Yellow
         Write-Host ''
     }
-    $version = '0.1.0'
+    $version = '0.1.1'
     $log = $null
     $result = 'cancelled'
     $phase = 'startup'
