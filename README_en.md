@@ -13,8 +13,8 @@ Backup and restore run locally and work offline. The scripts make no network req
 ## Download and get started
 
 1. Download the tool ZIP from the assets on the [latest release page](https://github.com/1210804389a-dev/dsh-windows-migration/releases/latest).
-2. On the old PC, extract the ZIP, read the usage guide, and quit DSH NEXT from the Windows system tray. Double-click `Backup-DSH.cmd`, press any key to start, select the workspaces you want to migrate, and choose where to save the backup.
-3. Move the entire backup folder to a local drive on the new PC. Double-click `Restore-DSH.cmd` inside it and press any key to start the restore.
+2. On the old PC, extract the ZIP, read the usage guide, and quit DSH NEXT from the Windows system tray. Double-click `Backup-DSH.cmd`, select the workspaces you want to migrate, and choose where to save the backup.
+3. Move the entire backup folder to a local drive on the new PC. Double-click `Restore-DSH.cmd` inside it to start the restore.
 
 Both operations show the copy progress as a percentage, the number of files copied, and the amount of data copied. The progress display updates when each file finishes copying, so a large file can take time to register. When the operation ends, the terminal prints the log location immediately above the exit prompt.
 

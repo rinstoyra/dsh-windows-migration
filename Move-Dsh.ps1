@@ -470,10 +470,6 @@ if ($MyInvocation.InvocationName -ne '.') {
         Write-Host 'Please read the instructions before running this script!!' -ForegroundColor Yellow
         Write-Host ''
     }
-    if ($Interactive) {
-        Write-Host "Press any key to start the $($Mode.ToLowerInvariant())..."
-        [void][Console]::ReadKey($true)
-    }
     $version = '0.1.0'
     $log = $null
     $result = 'cancelled'
